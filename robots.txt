@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://afterbuildhq.com/sitemap.xml
