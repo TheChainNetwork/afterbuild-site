@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we scan and contact | Afterbuild</title>
+<meta name="description" content="How and why Afterbuild checks public websites, and how to opt out.">
+<link rel="canonical" href="https://afterbuildhq.com/scanning/">
+<link rel="icon" href="/assets/afterbuild-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:title" content="How we scan and contact | Afterbuild">
+<meta property="og:description" content="How and why Afterbuild checks public websites, and how to opt out.">
+<meta property="og:type" content="website">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="/" aria-label="Afterbuild home"><svg width="170" height="42" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64"><rect x="2" y="2" width="60" height="60" rx="14" fill="#13233A"/><path d="M10 34h11l4-9 6 18 5-12h4l5 6 9-13" fill="none" stroke="#2BC4A0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="43" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#13233A">after<tspan fill="#0F8A72">build</tspan></text></svg>
+</a>
+<nav aria-label="Main"><a href="/how-it-works/">How it works</a><a href="/pricing/">Pricing</a><a href="/security/">Security</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a class="btn btn-small" href="/signup/">Sign up</a></nav>
+</div>
+</header>
+<main id="main" class="wrap page-scanning">
+<h1>Outreach and Scanning Policy</h1>
+<p><strong>Beta version 0.9. Effective January 5, 2027.</strong></p>
+<p>If you got an email from us about your website, or saw our checker in your server logs, this page explains what we did and why.</p>
+<h2>Why we check public websites</h2>
+<p>Many small businesses now run websites built with AI tools. When those sites break, owners often don't know. A booking page can show an error for days. We check public pages for visible faults and tell the owner, with proof. If they want ongoing care, we offer it.</p>
+<h2>What our checker does</h2>
+<p>It looks at your site the way any visitor's browser would:</p>
+<ul>
+<li>loads your public home page and the pages linked from your main menu,</li>
+<li>checks whether pages, images and links load,</li>
+<li>reads your SSL certificate's expiry date,</li>
+<li>notes server errors, missing pages, mixed-content warnings and JavaScript errors that appear on page load,</li>
+<li>takes a screenshot of what a visitor sees.</li>
+</ul>
+<h2>What our checker never does</h2>
+<ul>
+<li>It never submits forms, creates accounts or tries to log in.</li>
+<li>It never tests for security weaknesses or tries to get past any protection.</li>
+<li>It never runs load tests or heavy traffic.</li>
+<li>It respects robots.txt.</li>
+<li>It goes slowly: at most one request every few seconds to any one site, and only a few pages.</li>
+</ul>
+<h2>How to recognize it</h2>
+<p>Our checker identifies itself in every request with this user agent:</p>
+<p><code>AfterbuildChecker/1.0 (+https://afterbuildhq.com/scanning)</code></p>
+<p>To stop it visiting your site, add this to your robots.txt:</p>
+<pre><code>User-agent: AfterbuildChecker
+Disallow: /
+</code></pre>
+<p>Or email alerts@afterbuildhq.com and we will add your domain to our do-not-scan list.</p>
+<h2>What we keep</h2>
+<p>Only: your domain, the business name shown on the site, the AI builder it appears to use, a public business contact email shown on the site, the fault we saw, the date and a screenshot. See our Privacy Policy for how long we keep it.</p>
+<h2>How we email</h2>
+<ul>
+<li>We send at most one alert and one follow-up to a business. Never more.</li>
+<li>The alert says only what we saw and when, with a screenshot. We never exaggerate or threaten.</li>
+<li>Every email includes our postal address and an easy opt-out. Reply "remove" and we will not email you again. We act on it at once, and always within 10 business days.</li>
+<li>We contact US businesses. We do not email UK sole traders or individuals without consent.</li>
+<li>We are independent. We never claim to be, or to work for, any AI builder or hosting company.</li>
+</ul>
+<h2>Check an email is really from us</h2>
+<p>See <a href="/verify">Is this email real?</a>.</p>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<nav aria-label="Legal"><a href="/terms/">Terms</a> <a href="/privacy/">Privacy</a> <a href="/security/">Security and Access</a> <a href="/scanning/">How we scan</a> <a href="/access-authorization/">Access form</a> <a href="/fix-quote/">Fix quotes</a> <a href="/verify/">Is this email real?</a></nav>
+<p>Afterbuild is a trading name of Data Jigsaw Limited, registered in England and Wales, company number 09655831. Black Horse Chambers, 231 Elliot Street, Manchester M29 8DG, United Kingdom.</p>
+<p>Afterbuild is independent and is not affiliated with any AI website builder or hosting company.</p>
+</div>
+</footer>
+</body>
+</html>
