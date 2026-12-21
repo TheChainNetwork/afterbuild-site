@@ -11,7 +11,7 @@ a:hover{color:var(--ink)}
 .site-header{background:var(--white);border-bottom:1px solid var(--line)}
 .header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
 .logo{display:inline-flex}
-.site-header nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;font-size:16px}
+.site-header nav{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;font-size:16px}
 .site-header nav a{text-decoration:none;color:var(--ink)}
 .site-header nav a[aria-current=page]{font-weight:700;text-decoration:underline}
 main{padding-top:32px;padding-bottom:56px}
@@ -39,6 +39,6 @@ pre{background:var(--white);border:1px solid var(--line);padding:12px;border-rad
 .site-footer{background:var(--ink);color:#E8ECF2;font-size:15px;padding:28px 0}
 .site-footer a{color:var(--pulse)}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:12px}
-@media (max-width:600px){body{font-size:17px}.header-inner{flex-direction:column;align-items:flex-start}th,td{padding:8px}}
+@media (max-width:600px){body{font-size:17px}.header-inner .logo{order:1}.header-inner .header-signup{order:2;margin-left:auto}.site-header nav{order:3;width:100%;margin-left:0}th,td{padding:8px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media (max-width:600px){.btn{display:flex;width:100%;margin:10px 0}.btn-small{display:inline-flex;width:auto;margin:0}}
